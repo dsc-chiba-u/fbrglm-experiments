@@ -1,0 +1,13 @@
+# environment_metadata.yaml  —  captured 2026-12-16 20:31:16 JST
+captured_at: "2026-12-16 20:31:16 JST"
+cpu_total_threads: 32
+cpu_vendor: "GenuineIntel"
+cpu_model: "Intel(R) Xeon(R) Gold 6226R CPU @ 2.90GHz"
+cpu_cores_per_socket: 16
+cpu_sockets: 1
+cpu_max_mhz: 3900.0000
+ram_total: "93Gi"
+kernel: "Linux 6.8.0-136-generic"
+os: "Ubuntu 22.04.5 LTS"
+r_version: "R version 4.5.3 (2026-03-11)"
+note: "benchmarks re-run on this machine for SOFTX-D-26-00949R1 second-round review; docker image on Docker Hub / GHCR pins the R + package versions."

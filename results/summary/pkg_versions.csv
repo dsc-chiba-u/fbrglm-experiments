@@ -1,0 +1,12 @@
+"package","version","installed_from"
+"fbrglm","0.2.0",NA
+"glmnet","5.0","CRAN"
+"glmnetUtils","1.1.9","CRAN"
+"parsnip","1.6.0","CRAN"
+"workflows","1.3.0","CRAN"
+"survival","3.8.6","CRAN"
+"MASS","7.3.65","CRAN"
+"Matrix","1.7.5","CRAN"
+"broom","1.0.13","CRAN"
+"tune",NA,NA
+"rsample",NA,NA

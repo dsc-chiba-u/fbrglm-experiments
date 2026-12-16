@@ -2,20 +2,20 @@
 
 |scenario      |method           | median (ms)| relative to raw glmnet|interpretation                |
 |:-------------|:----------------|-----------:|----------------------:|:-----------------------------|
-|n200_p5       |fbrglm           |        5.12|                 1.92×|lightweight formula interface |
-|n200_p5       |glmnet_raw       |        2.67|                 1.00×|fastest matrix API            |
-|n200_p5       |glmnetUtils      |        3.97|                 1.49×|formula interface             |
-|n200_p5       |parsnip_workflow |       15.65|                 5.86×|full workflow framework       |
-|n1000_p20     |fbrglm           |        7.23|                 2.29×|lightweight formula interface |
-|n1000_p20     |glmnet_raw       |        3.15|                 1.00×|fastest matrix API            |
-|n1000_p20     |glmnetUtils      |        6.62|                 2.10×|formula interface             |
-|n1000_p20     |parsnip_workflow |       22.76|                 7.22×|full workflow framework       |
-|n1000_p20_f10 |fbrglm           |        7.27|                 2.40×|lightweight formula interface |
-|n1000_p20_f10 |glmnet_raw       |        3.03|                 1.00×|fastest matrix API            |
-|n1000_p20_f10 |glmnetUtils      |        7.80|                 2.58×|formula interface             |
-|n1000_p20_f10 |parsnip_workflow |       27.04|                 8.94×|full workflow framework       |
-|n2000_p50_f20 |fbrglm           |       13.88|                 2.95×|lightweight formula interface |
-|n2000_p50_f20 |glmnet_raw       |        4.71|                 1.00×|fastest matrix API            |
-|n2000_p50_f20 |glmnetUtils      |       18.97|                 4.03×|formula interface             |
-|n2000_p50_f20 |parsnip_workflow |       54.90|                11.66×|full workflow framework       |
+|n200_p5       |fbrglm           |       18.09|                 1.63×|lightweight formula interface |
+|n200_p5       |glmnet_raw       |       11.07|                 1.00×|fastest matrix API            |
+|n200_p5       |glmnetUtils      |       19.20|                 1.73×|formula interface             |
+|n200_p5       |parsnip_workflow |      111.45|                10.07×|full workflow framework       |
+|n1000_p20     |fbrglm           |       44.54|                 1.94×|lightweight formula interface |
+|n1000_p20     |glmnet_raw       |       22.99|                 1.00×|fastest matrix API            |
+|n1000_p20     |glmnetUtils      |       43.58|                 1.90×|formula interface             |
+|n1000_p20     |parsnip_workflow |      100.30|                 4.36×|full workflow framework       |
+|n1000_p20_f10 |fbrglm           |       51.76|                 3.30×|lightweight formula interface |
+|n1000_p20_f10 |glmnet_raw       |       15.67|                 1.00×|fastest matrix API            |
+|n1000_p20_f10 |glmnetUtils      |       45.56|                 2.91×|formula interface             |
+|n1000_p20_f10 |parsnip_workflow |      111.15|                 7.09×|full workflow framework       |
+|n2000_p50_f20 |fbrglm           |       64.47|                 3.48×|lightweight formula interface |
+|n2000_p50_f20 |glmnet_raw       |       18.51|                 1.00×|fastest matrix API            |
+|n2000_p50_f20 |glmnetUtils      |       40.97|                 2.21×|formula interface             |
+|n2000_p50_f20 |parsnip_workflow |      150.18|                 8.11×|full workflow framework       |
 
